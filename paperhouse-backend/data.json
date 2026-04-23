@@ -1,0 +1,110 @@
+{
+  "heroSlides": [
+    {
+      "title": "Build Signature Spaces with Confidence",
+      "text": "PaperHouse Construction & Design Studio delivers architecture, interiors, and construction under one expert team.",
+      "image": "/images/service-residential.jpg"
+    },
+    {
+      "title": "Design-Led Construction for Modern Living",
+      "text": "From concept drawings to final finishing, we create functional, aesthetic, and durable spaces.",
+      "image": "/images/hero-2.jpg"
+    },
+    {
+      "title": "Premium Quality, Transparent Execution",
+      "text": "Clear milestones, reliable timelines, and professional project management at every stage.",
+      "image": "/images/hero-3.jpg"
+    }
+  ],
+  "services": [
+    {
+      "title": "Residential Construction",
+      "text": "Luxury villas, duplexes, apartments, and custom homes tailored to your lifestyle.",
+      "image": "/images/service-residential.jpg"
+    },
+    {
+      "title": "Architectural Design",
+      "text": "2D planning, 3D concepts, and design validation focused on practical beauty.",
+      "image": "/images/service-architecture.jpg"
+    },
+    {
+      "title": "Commercial Projects",
+      "text": "Office, retail, and mixed-use spaces engineered for performance and brand identity.",
+      "image": "/images/service-commercial.jpg"
+    },
+    {
+      "title": "Interior Design & Fitout",
+      "text": "Space planning, material curation, lighting design, and premium execution.",
+      "image": "/images/service-interior.jpg"
+    },
+    {
+      "title": "Renovation & Remodeling",
+      "text": "Transform existing homes or offices into future-ready, high-value spaces.",
+      "image": "/images/service-renovation.jpg"
+    },
+    {
+      "title": "Project Management",
+      "text": "Budget tracking, milestone governance, quality checks, and on-time handover.",
+      "image": "/images/service-management.jpg"
+    }
+  ],
+  "completedProjects": [
+    {
+      "name": "Skyline Villa - Coimbatore",
+      "image": "/images/service-residential.jpg",
+      "description": ""
+    },
+    {
+      "name": "Lakeview Residence - Erode",
+      "image": "/images/hero-2.jpg"
+    },
+    {
+      "name": "Palm Avenue Office Fitout - Salem",
+      "image": "/images/project-office.jpg"
+    },
+    {
+      "name": "Green Court Interiors - Tiruppur",
+      "image": "/images/gallery-2.jpg"
+    },
+    {
+      "name": "Hill View",
+      "image": "/images/service-residential.jpg"
+    },
+    {
+      "name": "Lake View Duplex House",
+      "image": "/images/service-residential.jpg",
+      "description": "Entire Lake can be viewed from here",
+      "location": "Kerala"
+    }
+  ],
+  "ongoingProjects": [
+    {
+      "name": "Riverstone Duplex - Coimbatore",
+      "image": "/images/project-duplex.jpg"
+    },
+    {
+      "name": "Urban Square Commercial Block - Madurai",
+      "image": "/images/service-commercial.jpg"
+    },
+    {
+      "name": "Ashwood Premium Interiors - Chennai",
+      "image": "/images/project-interior.jpg"
+    },
+    {
+      "name": "Terrace Renovation Cluster - Pollachi",
+      "image": "/images/project-renovation.jpg"
+    }
+  ],
+  "about": {
+    "mission": "We believe great spaces shape great lives. At PaperHouse, we merge architectural thinking with construction expertise to deliver spaces that are not just built — but crafted with intention.",
+    "missionExtra": "Our integrated approach means your architect, engineer, and site manager are always aligned — removing silos, reducing delays, and ensuring the design you approved is the space you receive.",
+    "yearsOfExcellence": "12+"
+  },
+  "stats": [
+    { "value": 3000, "suffix": "+", "label": "Design Drawings" },
+    { "value": 220,  "suffix": "+", "label": "Projects Completed" },
+    { "value": 160,  "suffix": "+", "label": "Happy Clients" },
+    { "value": 15,   "suffix": "+", "label": "Projects Running" }
+  ],
+  "enquiries": []
+}

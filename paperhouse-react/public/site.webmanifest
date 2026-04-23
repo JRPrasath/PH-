@@ -1,0 +1,16 @@
+{
+  "name": "PaperHouse Construction & Design Studio",
+  "short_name": "PaperHouse",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0c1428",
+  "theme_color": "#0ea5a6",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
